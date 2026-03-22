@@ -1,0 +1,1 @@
+Designed and implemented a real-time FreeRTOS-based embedded system on the ESP32 for automated xylophone playback. Developed and integrated a personalized LLM pipeline that generates structured musical note events, which are processed and scheduled with deterministic, low-latency GPIO control for precise and synchronized chord execution.
